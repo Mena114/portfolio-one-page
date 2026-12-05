@@ -1,0 +1,25 @@
+# Mina Mousa - Brand Design Architect
+
+> Mina Mousa (مينا موسى) is an independent brand design architect based in Giza and working across Cairo, Egypt. He designs brand identity systems, logos, social media design, print, company profiles, invitations and portrait artwork for businesses in Egypt and the Gulf.
+
+Portfolio: https://mena114.github.io/portfolio-one-page/
+Languages: English and Arabic (the site switches language in the header)
+Contact: WhatsApp +20 120 727 5962
+
+## Services
+- Brand identity systems (logo, palette, typography, applications)
+- Logo design
+- Social media design
+- Print design (brochures, packaging, stationery)
+- Company profile design
+- Wedding and event invitations
+- Certificates and recognition design
+- Portrait artwork
+
+## Portfolio sections
+- Brand identities: BRONZA, SHARK CAR RENTAL, GREEN CHARM, MBIS (Maadi Brighton International School), CHOCOVÉ, THE CAVO, LABELLA, Dr. Mohamed Soliman, AURENZO, PERFECT, SIWA WITH KELANY, TRUFAKE, PRISTA, RONQ, ALJÁSKAA, HAMZA
+- Design categories: Logo gallery, Social media, Company profiles, Print, Wedding invitations, Certificates, Portrait artwork
+
+## Notes
+- All work shown is Mina Mousa's own design work.
+- Project pages are inside a single-page app; each project has its own link in the form https://mena114.github.io/portfolio-one-page/#bronza
